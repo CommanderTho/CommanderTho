@@ -488,9 +488,10 @@ function validateSvg(fileName, spec, mode, svg) {
 }
 
 // ---------- Read README + SVG files ----------
+const readText = (file) => fs.readFile(file, 'utf8').then((text) => text.replace(/\r\n/g, '\n'));
 let readme = '';
 try {
-  readme = await fs.readFile(path.join(root, 'README.md'), 'utf8');
+  readme = await readText(path.join(root, 'README.md'));
 } catch (error) {
   fail(`README.md not readable: ${error.message}`);
 }
@@ -515,7 +516,7 @@ const metaByFile = new Map();
 for (const fileName of expectedFiles) {
   let svg;
   try {
-    svg = await fs.readFile(path.join(cardsDir, fileName), 'utf8');
+    svg = await readText(path.join(cardsDir, fileName));
   } catch {
     continue;
   }
