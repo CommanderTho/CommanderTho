@@ -27,7 +27,7 @@
     <img width="49%" alt="GitHub stats as stacked block towers: 2 commits, 0 pull requests, 2 issues, 0 stars, 2 repositories." src="profile/cards/stats-light.svg">
   </picture><picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
-    <img width="49%" alt="Language share as a 10 by 10 square grid filling one percent at a time: Kotlin 100.0%." src="profile/cards/languages-light.svg">
+    <img width="49%" alt="Language share as a 10 by 10 square grid filling one percent at a time: Kotlin 65.7%, JavaScript 34.3%." src="profile/cards/languages-light.svg">
   </picture>
 </p>
 
