@@ -1,0 +1,336 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="256" viewBox="0 0 1280 256" role="img" aria-labelledby="card-title card-desc" shape-rendering="geometricPrecision">
+<title id="card-title">Rubik-Solver — project</title>
+<desc id="card-desc">A Rubik&apos;s cube solver application built to solve cubes quickly and accurately. Main language: Kotlin. Tags: rubik-cube, algorithm, solver. https://github.com/CommanderTho/Rubik-Solver</desc>
+<style>
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:block;src:url(data:font/woff2;base64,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) format('woff2')}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:block;src:url(data:font/woff2;base64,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) format('woff2')}
+svg{--cycle:12.5s}
+text{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.anim{transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.p-0{animation:p-0 var(--cycle) linear infinite both}
+.p-1{animation:p-1 var(--cycle) linear infinite both}
+.p-2{animation:p-2 var(--cycle) linear infinite both}
+.p-3{animation:p-3 var(--cycle) linear infinite both}
+.p-4{animation:p-4 var(--cycle) linear infinite both}
+.p-5{animation:p-5 var(--cycle) linear infinite both}
+.p-6{animation:p-6 var(--cycle) linear infinite both}
+.p-7{animation:p-7 var(--cycle) linear infinite both}
+.p-8{animation:p-8 var(--cycle) linear infinite both}
+.p-9{animation:p-9 var(--cycle) linear infinite both}
+.p-10{animation:p-10 var(--cycle) linear infinite both}
+.p-11{animation:p-11 var(--cycle) linear infinite both}
+.p-12{animation:p-12 var(--cycle) linear infinite both}
+.p-13{animation:p-13 var(--cycle) linear infinite both}
+.p-14{animation:p-14 var(--cycle) linear infinite both}
+.p-15{animation:p-15 var(--cycle) linear infinite both}
+.p-16{animation:p-16 var(--cycle) linear infinite both}
+.p-17{animation:p-17 var(--cycle) linear infinite both}
+.p-18{animation:p-18 var(--cycle) linear infinite both}
+.p-19{animation:p-19 var(--cycle) linear infinite both}
+.p-20{animation:p-20 var(--cycle) linear infinite both}
+.p-21{animation:p-21 var(--cycle) linear infinite both}
+.p-22{animation:p-22 var(--cycle) linear infinite both}
+.p-23{animation:p-23 var(--cycle) linear infinite both}
+@keyframes p-0{
+0%,62.5%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+63.3%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+69.5%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+70.353%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+71.05%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-1{
+0%,62.7%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+63.5%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+70.37%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+71.222%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+71.92%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-2{
+0%,62.9%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+63.7%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+71.239%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+72.092%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+72.789%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-3{
+0%,63.1%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+63.9%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+72.109%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+72.961%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+73.659%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-4{
+0%,63.3%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+64.1%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+72.978%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+73.831%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+74.528%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-5{
+0%,63.5%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+64.3%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+73.848%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+74.7%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+75.398%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-6{
+0%,63.7%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+64.5%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+74.717%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+75.57%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+76.267%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-7{
+0%,63.9%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+64.7%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+75.587%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+76.439%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+77.137%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-8{
+0%,64.1%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+64.9%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+76.457%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+77.309%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+78.007%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-9{
+0%,64.3%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+65.1%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+77.326%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+78.179%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+78.876%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-10{
+0%,64.5%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+65.3%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+78.196%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+79.048%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+79.746%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-11{
+0%,64.7%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+65.5%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+79.065%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+79.918%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+80.615%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-12{
+0%,64.9%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+65.7%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+79.935%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+80.787%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+81.485%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-13{
+0%,65.1%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+65.9%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+80.804%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+81.657%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+82.354%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-14{
+0%,65.3%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+66.1%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+81.674%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+82.526%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+83.224%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-15{
+0%,65.5%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+66.3%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+82.543%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+83.396%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+84.093%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-16{
+0%,65.7%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+66.5%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+83.413%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+84.266%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+84.963%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-17{
+0%,65.9%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+66.7%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+84.283%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+85.135%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+85.833%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-18{
+0%,66.1%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+66.9%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+85.152%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+86.005%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+86.702%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-19{
+0%,66.3%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+67.1%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+86.022%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+86.874%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+87.572%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-20{
+0%,66.5%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+67.3%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+86.891%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+87.744%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+88.441%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-21{
+0%,66.7%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+67.5%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+87.761%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+88.613%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+89.311%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-22{
+0%,66.9%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+67.7%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+88.63%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+89.483%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+90.18%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-23{
+0%,67.1%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+67.9%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+89.5%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+90.353%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+91.05%,100%{opacity:1;transform:scale(1)}
+}
+.f-0{animation:f-0 var(--cycle) linear infinite both}
+.f-1{animation:f-1 var(--cycle) linear infinite both}
+.f-2{animation:f-2 var(--cycle) linear infinite both}
+.f-3{animation:f-3 var(--cycle) linear infinite both}
+.f-4{animation:f-4 var(--cycle) linear infinite both}
+.f-5{animation:f-5 var(--cycle) linear infinite both}
+.f-6{animation:f-6 var(--cycle) linear infinite both}
+.f-7{animation:f-7 var(--cycle) linear infinite both}
+.f-8{animation:f-8 var(--cycle) linear infinite both}
+.f-9{animation:f-9 var(--cycle) linear infinite both}
+.f-10{animation:f-10 var(--cycle) linear infinite both}
+.f-11{animation:f-11 var(--cycle) linear infinite both}
+.f-12{animation:f-12 var(--cycle) linear infinite both}
+.f-13{animation:f-13 var(--cycle) linear infinite both}
+.f-14{animation:f-14 var(--cycle) linear infinite both}
+.f-15{animation:f-15 var(--cycle) linear infinite both}
+@keyframes f-0{
+0%,62.5%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+63.15%{opacity:0;transform:translate(0px,6px);animation-timing-function:linear}
+69.5%{opacity:0;transform:translate(0px,6px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+71.3%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-1{
+0%,62.807%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+63.457%{opacity:0;transform:translate(0px,6px);animation-timing-function:linear}
+70.833%{opacity:0;transform:translate(0px,6px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+72.633%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-2{
+0%,63.113%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+63.763%{opacity:0;transform:translate(0px,6px);animation-timing-function:linear}
+72.167%{opacity:0;transform:translate(0px,6px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+73.967%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-3{
+0%,63.42%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+64.07%{opacity:0;transform:translate(0px,6px);animation-timing-function:linear}
+73.5%{opacity:0;transform:translate(0px,6px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+75.3%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-4{
+0%,63.727%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+64.377%{opacity:0;transform:translate(0px,6px);animation-timing-function:linear}
+74.833%{opacity:0;transform:translate(0px,6px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+76.633%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-5{
+0%,64.033%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+64.683%{opacity:0;transform:translate(0px,6px);animation-timing-function:linear}
+76.167%{opacity:0;transform:translate(0px,6px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+77.967%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-6{
+0%,64.34%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+64.99%{opacity:0;transform:translate(0px,6px);animation-timing-function:linear}
+77.5%{opacity:0;transform:translate(0px,6px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+79.3%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-7{
+0%,64.647%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+65.297%{opacity:0;transform:translate(0px,6px);animation-timing-function:linear}
+78.833%{opacity:0;transform:translate(0px,6px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+80.633%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-8{
+0%,64.953%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+65.603%{opacity:0;transform:translate(0px,6px);animation-timing-function:linear}
+80.167%{opacity:0;transform:translate(0px,6px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+81.967%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-9{
+0%,65.26%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+65.91%{opacity:0;transform:translate(0px,6px);animation-timing-function:linear}
+81.5%{opacity:0;transform:translate(0px,6px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+83.3%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-10{
+0%,65.567%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+66.217%{opacity:0;transform:translate(0px,6px);animation-timing-function:linear}
+82.833%{opacity:0;transform:translate(0px,6px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+84.633%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-11{
+0%,65.873%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+66.523%{opacity:0;transform:translate(0px,6px);animation-timing-function:linear}
+84.167%{opacity:0;transform:translate(0px,6px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+85.967%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-12{
+0%,66.18%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+66.83%{opacity:0;transform:translate(0px,6px);animation-timing-function:linear}
+85.5%{opacity:0;transform:translate(0px,6px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+87.3%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-13{
+0%,66.487%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+67.137%{opacity:0;transform:translate(0px,6px);animation-timing-function:linear}
+86.833%{opacity:0;transform:translate(0px,6px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+88.633%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-14{
+0%,66.793%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+67.443%{opacity:0;transform:translate(0px,6px);animation-timing-function:linear}
+88.167%{opacity:0;transform:translate(0px,6px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+89.967%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-15{
+0%,67.1%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+67.75%{opacity:0;transform:translate(0px,6px);animation-timing-function:linear}
+89.5%{opacity:0;transform:translate(0px,6px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+91.3%,100%{opacity:1;transform:translate(0px,0px)}
+}
+</style>
+<rect x="0.75" y="0.75" width="1278.5" height="254.5" rx="22" fill="#F6F8FE" stroke="#C8D7FA" stroke-width="1.5"/>
+<g class="anim f-0"><text x="44" y="45" font-size="12" font-weight="700" fill="#4464AD" letter-spacing="2.2">PROJECT 01</text></g>
+<g class="anim f-1"><text x="44" y="98" font-size="42" font-weight="700" fill="#071335">Rubik-Solver</text><g transform="translate(362.4 68) scale(1.25)" fill="none" stroke="#2563EB" stroke-width="2.08" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8.5 7H17v8.5"/></g></g>
+<g class="anim f-3"><text x="48" y="126" font-size="15" font-weight="400" fill="#4464AD">github.com/CommanderTho/Rubik-Solver</text></g>
+<g class="anim f-4"><text x="44" y="160" font-size="20" font-weight="400" fill="#071335">A Rubik&apos;s cube solver application built to solve cubes quickly and</text><text x="44" y="186" font-size="20" font-weight="400" fill="#071335">accurately.</text></g>
+<g class="anim f-5"><rect x="44" y="201" width="11" height="11" rx="2.8" fill="#2563EB" class="anim p-8"/><text x="64" y="214" font-size="17" font-weight="700" fill="#071335">Kotlin</text></g>
+<g class="anim p-10"><rect x="155.2" y="195" width="114.4" height="30" rx="7" fill="#E6EDFD" stroke="#C8D7FA" stroke-width="1.2"/><text x="166.2" y="215.04" font-size="14" font-weight="400" fill="#4464AD">#rubik-cube</text></g>
+<g class="anim p-13"><rect x="279.6" y="195" width="106" height="30" rx="7" fill="#E6EDFD" stroke="#C8D7FA" stroke-width="1.2"/><text x="290.6" y="215.04" font-size="14" font-weight="400" fill="#4464AD">#algorithm</text></g>
+<g class="anim p-16"><rect x="395.6" y="195" width="80.8" height="30" rx="7" fill="#E6EDFD" stroke="#C8D7FA" stroke-width="1.2"/><text x="406.6" y="215.04" font-size="14" font-weight="400" fill="#4464AD">#solver</text></g>
+<rect x="1088" y="52" width="148" height="148" rx="20" fill="#E6EDFD" stroke="#C8D7FA" stroke-width="1.4"/>
+<rect x="1104" y="68" width="34" height="34" rx="6" fill="#2563EB" stroke="none" class="anim p-10"/>
+<rect x="1145" y="68" width="34" height="34" rx="6" fill="#92B0F5" stroke="none" class="anim p-11"/>
+<rect x="1186" y="68" width="34" height="34" rx="6" fill="#608DF0" stroke="none" class="anim p-13"/>
+<rect x="1104" y="109" width="34" height="34" rx="6" fill="#799FF3" stroke="none" class="anim p-15"/>
+<rect x="1145" y="109" width="34" height="34" rx="6" fill="#C2D3F9" stroke="#A7BFF7" stroke-width="1.2" class="anim p-16"/>
+<rect x="1186" y="109" width="34" height="34" rx="6" fill="#2563EB" stroke="none" class="anim p-18"/>
+<rect x="1104" y="150" width="34" height="34" rx="6" fill="#4479EE" stroke="none" class="anim p-20"/>
+<rect x="1145" y="150" width="34" height="34" rx="6" fill="#2563EB" stroke="none" class="anim p-21"/>
+<rect x="1186" y="150" width="34" height="34" rx="6" fill="#ABC2F7" stroke="#A7BFF7" stroke-width="1.2" class="anim p-23"/>
+<rect x="1100" y="64" width="7" height="7" rx="2" fill="#8EAEF5"/><rect x="1217" y="64" width="7" height="7" rx="2" fill="#2563EB"/><rect x="1100" y="181" width="7" height="7" rx="2" fill="#A7BFF7"/><rect x="1217" y="181" width="7" height="7" rx="2" fill="#8EAEF5"/>
+</svg>

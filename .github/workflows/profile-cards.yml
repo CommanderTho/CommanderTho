@@ -1,0 +1,62 @@
+name: Refresh profile cards
+
+on:
+  schedule:
+    # Daily at 03:17 UTC
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "profile/**"
+      - "!profile/cards/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
+
+jobs:
+  render:
+    name: Fetch GitHub data and render cards
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch GitHub stats, languages and contributions
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node profile/fetch.mjs
+
+      - name: Render cards and README.md
+        run: node profile/render.mjs
+
+      - name: Validate generated SVGs and README.md
+        run: node profile/validate.mjs
+
+      - name: Commit refreshed cards when changed
+        run: |
+          if [ -z "$(git status --porcelain -- README.md profile/cards)" ]; then
+            echo "Profile cards are already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md profile/cards
+          git commit -m "chore(profile): refresh profile cards"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

@@ -1,0 +1,297 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="156" viewBox="0 0 630 156" role="img" aria-labelledby="card-title card-desc" shape-rendering="geometricPrecision">
+<title id="card-title">GitHub link</title>
+<desc id="card-desc">A small GitHub button card with the GitHub logo, linking to https://github.com/CommanderTho.</desc>
+<style>
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:block;src:url(data:font/woff2;base64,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) format('woff2')}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:block;src:url(data:font/woff2;base64,d09GMgABAAAAAAPMAA8AAAAAB5wAAAN0AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwATBEICoN8gygLFgABNgIkAygEIAWEJgcgGykGURRxJft54BhLT3BkIpZ0tKVpu5h0jUJ/6ePpeP4Knjeb+f6sz7JnD5jXB4whgBIYyuiqAKlHLKOUxFdruhcioW+iCGSiAKCteuLN3O8XSFarEuCuq1qEEbQAgyig8LcHf5EHsAf6rf4H0C07cDrdeaLvgocZZ/di/L6V9S2gyO+j84EuBRTYwBPMscF5m5NwAOmlfWcEuAMAIRyEwFkZCVr4PqzXby6QYQP8FzBCu4zEtOdbpgBKQEb3msvhvwQrimXPUz3InADavJybtlOkvd4WB9U13KAe9QTQkqbLohcqAQUnrS/+YHMD4IQGUfrz7zGMXxrR2PvuGVRVL0G0JCEcFPAXA/Fi9zSLGDDjkj3mhfCXYBAqeAOAAAWQoq6BmoD6AChgAH9xAvwlFAI0B0VppLBFR9BQAvQyd9JhuxMAACDkyAuABuAPcIAd4AoIxtaZQYq7xBHkZpV49yBP7efrPmHT06dibHj2zNz85Al6w0O96T5q/QNz8yMRLSbrHz823UxlGqZNG1rBhKRodDNFr5m8YYmTcVf/VMtCEIdAsRYPZeJhLIyNIZhotd40mcC95vamrPDxrE032Iab1bnXYf21trN+uqtwfHV5TeE4eFp9w1RX0biata4plrXEqrCWWdY0q3n17F8jo6Lx3SW0vVyTcC9hjdys6l4Vw87ajtaaa+EzVr5cc8jYGHHth9AFPZMWTNg7nrzZ2lnZA65NroHsrEFrkzVI68JbNecXRF29JJjeMTjQ5r13wd7Dv4cfLXjk7bL2LSDNOWPZ4in9a/ryCrOzGvP61vRPWbGYtA2JIzExI4nwY1QiboAdp285UwO0gso0fMU1Aqh826LwtNpxXqVfHYbxAfDq4blDYPeX9z/9LBWlRhkfYYSdAiD4mAE1R4h/Pm1gdFLHQV4cuEC3uhuwrvUa8JIAbSeHq+wEcD+DAqZNDJKdwDXvS1aE+2cVh2usId8fa5NIYt2EmjF28coqAXeBrB2Ha6wX7vRv5E0OdEM+WWCJyDw21Z3OZrKQFR0ZEWS2QGgLBVDTCPJobnRCyIYCXE9LT1d3pZ9znNvndtzAysjgRCtufP/yMfTwQbwlzfV0XIi7tEC9iRtecyAgh05FuKEIsSCBv1WFhZCHUF9bm8lGLBFFiwr52qLV9hvDVXHasP/TAwgA) format('woff2')}
+svg{--cycle:11.5s}
+text{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.anim{transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.flip-0{animation:flip-0 var(--cycle) linear infinite both}
+.flip-1{animation:flip-1 var(--cycle) linear infinite both}
+.flip-2{animation:flip-2 var(--cycle) linear infinite both}
+.flip-3{animation:flip-3 var(--cycle) linear infinite both}
+.flip-4{animation:flip-4 var(--cycle) linear infinite both}
+.flip-5{animation:flip-5 var(--cycle) linear infinite both}
+.flip-6{animation:flip-6 var(--cycle) linear infinite both}
+.flip-7{animation:flip-7 var(--cycle) linear infinite both}
+.flip-8{animation:flip-8 var(--cycle) linear infinite both}
+.flip-9{animation:flip-9 var(--cycle) linear infinite both}
+.flip-10{animation:flip-10 var(--cycle) linear infinite both}
+.flip-11{animation:flip-11 var(--cycle) linear infinite both}
+@keyframes flip-0{
+0%,62.5%{opacity:1;transform:scaleX(1);animation-timing-function:ease-in}
+63.4%{opacity:0;transform:scaleX(.04);animation-timing-function:linear}
+69.5%{opacity:0;transform:scaleX(.04);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+70.6%{opacity:1;transform:scaleX(1.06);animation-timing-function:ease-in-out}
+71.5%,100%{opacity:1;transform:scaleX(1)}
+}
+@keyframes flip-1{
+0%,62.918%{opacity:1;transform:scaleX(1);animation-timing-function:ease-in}
+63.818%{opacity:0;transform:scaleX(.04);animation-timing-function:linear}
+71.318%{opacity:0;transform:scaleX(.04);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+72.418%{opacity:1;transform:scaleX(1.06);animation-timing-function:ease-in-out}
+73.318%,100%{opacity:1;transform:scaleX(1)}
+}
+@keyframes flip-2{
+0%,63.336%{opacity:1;transform:scaleX(1);animation-timing-function:ease-in}
+64.236%{opacity:0;transform:scaleX(.04);animation-timing-function:linear}
+73.136%{opacity:0;transform:scaleX(.04);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+74.236%{opacity:1;transform:scaleX(1.06);animation-timing-function:ease-in-out}
+75.136%,100%{opacity:1;transform:scaleX(1)}
+}
+@keyframes flip-3{
+0%,63.755%{opacity:1;transform:scaleX(1);animation-timing-function:ease-in}
+64.655%{opacity:0;transform:scaleX(.04);animation-timing-function:linear}
+74.955%{opacity:0;transform:scaleX(.04);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+76.055%{opacity:1;transform:scaleX(1.06);animation-timing-function:ease-in-out}
+76.955%,100%{opacity:1;transform:scaleX(1)}
+}
+@keyframes flip-4{
+0%,64.173%{opacity:1;transform:scaleX(1);animation-timing-function:ease-in}
+65.073%{opacity:0;transform:scaleX(.04);animation-timing-function:linear}
+76.773%{opacity:0;transform:scaleX(.04);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+77.873%{opacity:1;transform:scaleX(1.06);animation-timing-function:ease-in-out}
+78.773%,100%{opacity:1;transform:scaleX(1)}
+}
+@keyframes flip-5{
+0%,64.591%{opacity:1;transform:scaleX(1);animation-timing-function:ease-in}
+65.491%{opacity:0;transform:scaleX(.04);animation-timing-function:linear}
+78.591%{opacity:0;transform:scaleX(.04);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+79.691%{opacity:1;transform:scaleX(1.06);animation-timing-function:ease-in-out}
+80.591%,100%{opacity:1;transform:scaleX(1)}
+}
+@keyframes flip-6{
+0%,65.009%{opacity:1;transform:scaleX(1);animation-timing-function:ease-in}
+65.909%{opacity:0;transform:scaleX(.04);animation-timing-function:linear}
+80.409%{opacity:0;transform:scaleX(.04);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+81.509%{opacity:1;transform:scaleX(1.06);animation-timing-function:ease-in-out}
+82.409%,100%{opacity:1;transform:scaleX(1)}
+}
+@keyframes flip-7{
+0%,65.427%{opacity:1;transform:scaleX(1);animation-timing-function:ease-in}
+66.327%{opacity:0;transform:scaleX(.04);animation-timing-function:linear}
+82.227%{opacity:0;transform:scaleX(.04);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+83.327%{opacity:1;transform:scaleX(1.06);animation-timing-function:ease-in-out}
+84.227%,100%{opacity:1;transform:scaleX(1)}
+}
+@keyframes flip-8{
+0%,65.845%{opacity:1;transform:scaleX(1);animation-timing-function:ease-in}
+66.745%{opacity:0;transform:scaleX(.04);animation-timing-function:linear}
+84.045%{opacity:0;transform:scaleX(.04);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+85.145%{opacity:1;transform:scaleX(1.06);animation-timing-function:ease-in-out}
+86.045%,100%{opacity:1;transform:scaleX(1)}
+}
+@keyframes flip-9{
+0%,66.264%{opacity:1;transform:scaleX(1);animation-timing-function:ease-in}
+67.164%{opacity:0;transform:scaleX(.04);animation-timing-function:linear}
+85.864%{opacity:0;transform:scaleX(.04);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+86.964%{opacity:1;transform:scaleX(1.06);animation-timing-function:ease-in-out}
+87.864%,100%{opacity:1;transform:scaleX(1)}
+}
+@keyframes flip-10{
+0%,66.682%{opacity:1;transform:scaleX(1);animation-timing-function:ease-in}
+67.582%{opacity:0;transform:scaleX(.04);animation-timing-function:linear}
+87.682%{opacity:0;transform:scaleX(.04);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+88.782%{opacity:1;transform:scaleX(1.06);animation-timing-function:ease-in-out}
+89.682%,100%{opacity:1;transform:scaleX(1)}
+}
+@keyframes flip-11{
+0%,67.1%{opacity:1;transform:scaleX(1);animation-timing-function:ease-in}
+68%{opacity:0;transform:scaleX(.04);animation-timing-function:linear}
+89.5%{opacity:0;transform:scaleX(.04);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+90.6%{opacity:1;transform:scaleX(1.06);animation-timing-function:ease-in-out}
+91.5%,100%{opacity:1;transform:scaleX(1)}
+}
+.p-0{animation:p-0 var(--cycle) linear infinite both}
+.p-1{animation:p-1 var(--cycle) linear infinite both}
+.p-2{animation:p-2 var(--cycle) linear infinite both}
+.p-3{animation:p-3 var(--cycle) linear infinite both}
+.p-4{animation:p-4 var(--cycle) linear infinite both}
+.p-5{animation:p-5 var(--cycle) linear infinite both}
+.p-6{animation:p-6 var(--cycle) linear infinite both}
+.p-7{animation:p-7 var(--cycle) linear infinite both}
+.p-8{animation:p-8 var(--cycle) linear infinite both}
+.p-9{animation:p-9 var(--cycle) linear infinite both}
+.p-10{animation:p-10 var(--cycle) linear infinite both}
+.p-11{animation:p-11 var(--cycle) linear infinite both}
+@keyframes p-0{
+0%,62.5%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+63.3%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+69.5%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+70.27%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+70.9%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-1{
+0%,62.918%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+63.718%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+71.318%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+72.088%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+72.718%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-2{
+0%,63.336%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+64.136%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+73.136%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+73.906%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+74.536%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-3{
+0%,63.755%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+64.555%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+74.955%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+75.725%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+76.355%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-4{
+0%,64.173%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+64.973%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+76.773%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+77.543%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+78.173%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-5{
+0%,64.591%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+65.391%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+78.591%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+79.361%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+79.991%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-6{
+0%,65.009%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+65.809%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+80.409%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+81.179%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+81.809%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-7{
+0%,65.427%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+66.227%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+82.227%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+82.997%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+83.627%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-8{
+0%,65.845%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+66.645%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+84.045%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+84.815%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+85.445%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-9{
+0%,66.264%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+67.064%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+85.864%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+86.634%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+87.264%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-10{
+0%,66.682%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+67.482%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+87.682%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+88.452%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+89.082%,100%{opacity:1;transform:scale(1)}
+}
+@keyframes p-11{
+0%,67.1%{opacity:1;transform:scale(1);animation-timing-function:ease-in}
+67.9%{opacity:0;transform:scale(0.25);animation-timing-function:linear}
+89.5%{opacity:0;transform:scale(0.25);animation-timing-function:ease-out}
+90.27%{opacity:1;transform:scale(1.12);animation-timing-function:ease-in-out}
+90.9%,100%{opacity:1;transform:scale(1)}
+}
+.f-0{animation:f-0 var(--cycle) linear infinite both}
+.f-1{animation:f-1 var(--cycle) linear infinite both}
+.f-2{animation:f-2 var(--cycle) linear infinite both}
+.f-3{animation:f-3 var(--cycle) linear infinite both}
+.f-4{animation:f-4 var(--cycle) linear infinite both}
+.f-5{animation:f-5 var(--cycle) linear infinite both}
+.f-6{animation:f-6 var(--cycle) linear infinite both}
+.f-7{animation:f-7 var(--cycle) linear infinite both}
+.f-8{animation:f-8 var(--cycle) linear infinite both}
+.f-9{animation:f-9 var(--cycle) linear infinite both}
+.f-10{animation:f-10 var(--cycle) linear infinite both}
+.f-11{animation:f-11 var(--cycle) linear infinite both}
+@keyframes f-0{
+0%,62.5%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+63.15%{opacity:0;transform:translate(0px,5px);animation-timing-function:linear}
+69.5%{opacity:0;transform:translate(0px,5px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+71.3%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-1{
+0%,62.918%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+63.568%{opacity:0;transform:translate(0px,5px);animation-timing-function:linear}
+71.318%{opacity:0;transform:translate(0px,5px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+73.118%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-2{
+0%,63.336%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+63.986%{opacity:0;transform:translate(0px,5px);animation-timing-function:linear}
+73.136%{opacity:0;transform:translate(0px,5px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+74.936%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-3{
+0%,63.755%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+64.405%{opacity:0;transform:translate(0px,5px);animation-timing-function:linear}
+74.955%{opacity:0;transform:translate(0px,5px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+76.755%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-4{
+0%,64.173%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+64.823%{opacity:0;transform:translate(0px,5px);animation-timing-function:linear}
+76.773%{opacity:0;transform:translate(0px,5px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+78.573%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-5{
+0%,64.591%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+65.241%{opacity:0;transform:translate(0px,5px);animation-timing-function:linear}
+78.591%{opacity:0;transform:translate(0px,5px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+80.391%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-6{
+0%,65.009%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+65.659%{opacity:0;transform:translate(0px,5px);animation-timing-function:linear}
+80.409%{opacity:0;transform:translate(0px,5px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+82.209%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-7{
+0%,65.427%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+66.077%{opacity:0;transform:translate(0px,5px);animation-timing-function:linear}
+82.227%{opacity:0;transform:translate(0px,5px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+84.027%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-8{
+0%,65.845%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+66.495%{opacity:0;transform:translate(0px,5px);animation-timing-function:linear}
+84.045%{opacity:0;transform:translate(0px,5px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+85.845%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-9{
+0%,66.264%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+66.914%{opacity:0;transform:translate(0px,5px);animation-timing-function:linear}
+85.864%{opacity:0;transform:translate(0px,5px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+87.664%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-10{
+0%,66.682%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+67.332%{opacity:0;transform:translate(0px,5px);animation-timing-function:linear}
+87.682%{opacity:0;transform:translate(0px,5px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+89.482%,100%{opacity:1;transform:translate(0px,0px)}
+}
+@keyframes f-11{
+0%,67.1%{opacity:1;transform:translate(0px,0px);animation-timing-function:ease-in}
+67.75%{opacity:0;transform:translate(0px,5px);animation-timing-function:linear}
+89.5%{opacity:0;transform:translate(0px,5px);animation-timing-function:cubic-bezier(.2,.75,.3,1)}
+91.3%,100%{opacity:1;transform:translate(0px,0px)}
+}
+</style>
+<rect x="0.75" y="0.75" width="628.5" height="154.5" rx="22" fill="#F6F8FE" stroke="#C8D7FA" stroke-width="1.5"/>
+<rect x="1.5" y="1.5" width="627" height="153" rx="21" fill="none" stroke="#2563EB" stroke-width="2" opacity="0.6"/>
+<g class="anim flip-0"><rect x="32" y="30" width="96" height="96" rx="20" fill="#FBFCFF" stroke="#A7BFF7" stroke-width="1.4"/><g transform="translate(55 53) scale(2.0833333333333335)" fill="#2563EB" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></g><rect x="104" y="42" width="8" height="8" rx="2" fill="#2563EB"/></g>
+<g class="anim f-2"><text x="152" y="76" font-size="44" font-weight="700" fill="#071335">GitHub</text></g>
+<g class="anim f-4"><text x="154" y="108" font-size="19" font-weight="400" fill="#4464AD">github.com/CommanderTho</text></g>
+<g class="anim p-5"><rect x="552" y="56" width="44" height="44" rx="13" fill="#E6EDFD" stroke="#C8D7FA" stroke-width="1.3"/><g transform="translate(562 66) scale(1)" fill="none" stroke="#2563EB" stroke-width="2.20" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8.5 7H17v8.5"/></g></g>
+<rect x="532" y="118" width="7" height="7" rx="2" fill="#A7BFF7" class="anim p-6"/>
+<rect x="544" y="118" width="7" height="7" rx="2" fill="#A7BFF7" class="anim p-8"/>
+<rect x="556" y="118" width="7" height="7" rx="2" fill="#2563EB" class="anim p-10"/>
+</svg>

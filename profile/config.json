@@ -1,0 +1,67 @@
+{
+  "username": "CommanderTho",
+  "repository": "CommanderTho",
+  "name": "D.Thong",
+  "role": "High school student & C++ competitive programmer",
+  "location": "Vietnam",
+  "started": 2024,
+  "avatar": {
+    "path": "profile/avatar.jpg",
+    "focusX": 0.55,
+    "focusY": 0.345,
+    "zoom": 0.67
+  },
+  "about": [
+    {
+      "message": "Working on some small projects",
+      "date": "today"
+    },
+    {
+      "message": "Learning Dynamic Programming",
+      "date": "this week"
+    },
+    {
+      "message": "Started in 2024",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "C++",
+    "Python",
+    "Git",
+    "Node.js"
+  ],
+  "projects": [
+    {
+      "name": "Rubik-Solver",
+      "url": "https://github.com/CommanderTho/Rubik-Solver",
+      "description": "A Rubik's cube solver application built to solve cubes quickly and accurately.",
+      "language": "Kotlin",
+      "tags": [
+        "rubik-cube",
+        "algorithm",
+        "solver"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/CommanderTho"
+    }
+  ],
+  "theme": {
+    "light": {
+      "accent": "#2563EB",
+      "page": "#FFFFFF"
+    },
+    "dark": {
+      "accent": "#4F8DFF",
+      "page": "#0D1117"
+    }
+  },
+  "animation": {
+    "minSeconds": 10,
+    "maxSeconds": 14
+  }
+}
