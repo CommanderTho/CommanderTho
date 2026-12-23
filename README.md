@@ -34,7 +34,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
-    <img width="100%" alt="Contribution calendar with the longest streak highlighted: 6 total contributions, current streak 1 day (2026-12-21 to 2026-12-21), longest streak 1 day (2026-10-29 to 2026-10-29)." src="profile/cards/streak-light.svg">
+    <img width="100%" alt="Contribution calendar with the longest streak highlighted: 6 total contributions, current streak 0 days, longest streak 1 day (2026-10-29 to 2026-10-29)." src="profile/cards/streak-light.svg">
   </picture>
 </p>
 
