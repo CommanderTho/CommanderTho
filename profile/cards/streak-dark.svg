@@ -695,6 +695,7 @@ text{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,mon
 <rect x="872" y="153.923" width="12" height="12" rx="3.1" fill="#182640" class="anim p-23"/>
 <rect x="872" y="169.231" width="12" height="12" rx="3.1" fill="#182640" class="anim p-23"/>
 <rect x="872" y="184.538" width="12" height="12" rx="3.1" fill="#182640" class="anim p-23"/>
+<rect x="872" y="199.846" width="12" height="12" rx="3.1" fill="#182640" class="anim p-23"/>
 <rect x="748.538" y="168.231" width="14" height="14" rx="4.1" fill="#F1F6FF" stroke="#101723" stroke-width="2.2" class="anim hl-0"/>
 <g><text x="76" y="249" font-size="12" font-weight="400" fill="#A6C5FD">Less</text><rect x="114.4" y="239" width="11" height="11" rx="2.8" fill="#182640"/><rect x="130.4" y="239" width="11" height="11" rx="2.8" fill="#223963"/><rect x="146.4" y="239" width="11" height="11" rx="2.8" fill="#2E508D"/><rect x="162.4" y="239" width="11" height="11" rx="2.8" fill="#3D6BBF"/><rect x="178.4" y="239" width="11" height="11" rx="2.8" fill="#649BFF"/><text x="196.4" y="249" font-size="12" font-weight="400" fill="#A6C5FD">More</text><rect x="247.2" y="238" width="13" height="13" rx="3.2" fill="#F1F6FF" stroke="#101723" stroke-width="1.5"/><text x="268.2" y="249" font-size="12" font-weight="400" fill="#A6C5FD">longest streak</text><text x="76" y="272" font-size="12" font-weight="400" fill="#A6C5FD">Each square is one day. Longest streak lights up day by day.</text></g>
 <rect x="910" y="92" width="326" height="214" rx="18" fill="#141F31" stroke="#17243B" stroke-width="1.2"/>
